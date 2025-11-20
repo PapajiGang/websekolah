@@ -4,10 +4,7 @@ Ini adalah dokumentasi singkat untuk mengakses **panel admin** MI PSM Sidorejo.
 
 ## Informasi Login
 
-Untuk keperluan **demo atau pengelolaan lokal**, gunakan akun berikut:
-
-- **Username:** `admin`
-- **Password:** `admin.mipsmsidorejo`
+Jika ingin login, gunakan **username** dan **password** yang saya lampirkan di folder **admin**.
 
 > ⚠️ **Catatan Keamanan:**  
 > Jangan gunakan informasi ini pada server publik. Ubah password setelah login pertama untuk menjaga keamanan.  
@@ -24,9 +21,9 @@ Untuk keperluan **demo atau pengelolaan lokal**, gunakan akun berikut:
 ## Kontak
 
 Jika ada masalah teknis, hubungi:  
-**Email:** info@sidorejo.sch.id  
-**Telepon:** (0285) 1234567
+**Email:** lordpapaji1@gmail.com
 
 ## Note
-**Ini Adalah Script OpenSource**
+**Ini Adalah Script Terbuka**
+
 **Kami Tidak Bertanggung Jawab Jika Terjadi Kehilangan Data**
